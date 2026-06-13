@@ -144,20 +144,3 @@ User Message
 API docs: **http://localhost:8000/docs**
 
 ---
-
-## Deployment
-
-### Backend (Render / Railway)
-```
-Root dir    : backend
-Build cmd   : pip install -r requirements.txt
-Start cmd   : uvicorn main:app --host 0.0.0.0 --port $PORT
-Env vars    : GROQ_API_KEY, SECRET_KEY, DATABASE_URL, ALLOWED_ORIGINS
-```
-
-### Frontend (Vercel)
-```
-Root dir    : frontend
-Build cmd   : npm run build
-Env var     : NEXT_PUBLIC_API_URL=https://your-backend.onrender.com/api/v1
-```
