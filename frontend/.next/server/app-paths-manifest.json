@@ -1,0 +1,8 @@
+{
+  "/journal/page": "app/journal/page.js",
+  "/mood/page": "app/mood/page.js",
+  "/toolkit/page": "app/toolkit/page.js",
+  "/goals/page": "app/goals/page.js",
+  "/profile/page": "app/profile/page.js",
+  "/dashboard/page": "app/dashboard/page.js"
+}

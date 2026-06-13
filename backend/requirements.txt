@@ -1,0 +1,27 @@
+# ── Web framework ──────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+
+# ── Database ───────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.30
+alembic==1.13.1
+
+# ── Validation & config ────────────────────────────────────────────────────────
+pydantic==2.7.1
+pydantic-settings==2.2.1
+pydantic[email]
+email-validator==2.1.1
+
+# ── Auth ───────────────────────────────────────────────────────────────────────
+python-jose[cryptography]==3.3.0
+bcrypt==4.1.3
+python-multipart==0.0.9
+
+# ── HTTP & utilities ───────────────────────────────────────────────────────────
+aiofiles==23.2.1
+python-dotenv==1.0.1
+
+# ── Groq API (Llama 3.3 70B — free tier, replaces all local ML models) ─────────
+groq==1.4.0
+
+# ── Total install: ~30 MB | Startup: ~2s | RAM: ~100 MB ──────────────────────

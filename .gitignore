@@ -1,0 +1,11 @@
+# Dependency directories
+node_modules/
+.env
+
+# Build output
+build/
+dist/
+
+# Logs & cache
+*.log
+.cache/
