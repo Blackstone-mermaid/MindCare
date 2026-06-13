@@ -1,11 +1,26 @@
-# Dependency directories
-node_modules/
+# --- Environment files ---
 .env
+*.env
 
-# Build output
+# --- Python virtual environment ---
+venv/
+venv*/
+
+# --- Node.js dependencies ---
+node_modules/
+
+# --- Build output ---
 build/
 dist/
 
-# Logs & cache
+# --- Logs & cache ---
 *.log
 .cache/
+__pycache__/
+*.pyc
+
+# --- OS / IDE files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
